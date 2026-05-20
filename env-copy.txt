@@ -1,0 +1,19 @@
+# =========================================================================
+# Tokenstock.ai Platform Infrastructure V2 - Environment Template
+# Duplicate this file as '.env' locally and populate with valid credentials.
+# =========================================================================
+
+# Core Application Server Config
+PORT=3000
+NODE_ENV=development
+
+# Blockchain Infrastructure Connectivity
+RPC_URL=https://eth-mainnet.g.alchemy.com/v2/YOUR_API_KEY
+RESERVE_RPC_URL=https://mainnet.infura.io/v3/YOUR_API_KEY
+
+# Real-Time Market Data Feeds (WebSockets)
+PRICE_FEED_WS=wss://stream.binance.com:9443/ws/btcusdt@ticker
+
+# Compliance & Identity Verification Integration (ONCHAINID)
+ONCHAINID_API_THEME=dark
+ONCHAINID_ENDPOINT=https://api.onchainid.com/v1

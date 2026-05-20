@@ -1,0 +1,18 @@
+{
+  "name": "tokenstock-v2",
+  "version": "2.0.0",
+  "description": "Institutional-grade RWA and commodity tokenization platform infrastructure.",
+  "main": "ArbitrageBot.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node ArbitrageBot.mjs",
+    "dashboard": "node server.js"
+  },
+  "dependencies": {
+    "@erc-3643/core": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.11.1",
+    "express": "^4.19.2",
+    "ws": "^8.16.0"
+  }
+}
